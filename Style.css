@@ -1,0 +1,38 @@
+body
+{
+
+	 background-color: whitesmoke;
+	font-family:Arial,sans-serif;
+	margin: 0;
+	padding: 0;
+	color: #333;
+	box-shadow: 5px 5px powderblue;
+}
+header
+       {
+       	font-family: Arial;
+       	color:goldenrod;
+       	padding: 15px;
+       	background-color: #008080;
+       }
+nav    
+
+       {
+       	display: inline;
+       	padding: 0;
+       }
+section
+       {
+       	padding: 20px;
+       	text-align: center;
+       }
+footer 
+      {
+      	background-color: #333;
+      	color: chocolate;
+      	text-align: center;
+      	padding: 10px;
+      }
+
+
+	  
